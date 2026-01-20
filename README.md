@@ -53,6 +53,7 @@ No pretrained models are used. LLM usage (if any) is limited to code drafting an
 This repo uses uv (`pyproject.toml` + `uv.lock`).
 
 Install dependencies:
+- `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex`
 - `uv sync`
 
 Run on one or more tar files:

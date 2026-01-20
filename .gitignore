@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/
+
+# input archives
+*.tar
+# local datasets / outputs
+outputs/
+
+# uv / venv
+.venv/

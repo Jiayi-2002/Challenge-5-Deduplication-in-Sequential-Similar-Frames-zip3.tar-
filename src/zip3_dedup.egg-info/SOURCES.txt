@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/zip3_dedup/__init__.py
+src/zip3_dedup/audit.py
+src/zip3_dedup/dedup.py
+src/zip3_dedup/tar_utils.py
+src/zip3_dedup.egg-info/PKG-INFO
+src/zip3_dedup.egg-info/SOURCES.txt
+src/zip3_dedup.egg-info/dependency_links.txt
+src/zip3_dedup.egg-info/requires.txt
+src/zip3_dedup.egg-info/top_level.txt
